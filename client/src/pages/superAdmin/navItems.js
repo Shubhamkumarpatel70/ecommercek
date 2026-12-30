@@ -1,0 +1,31 @@
+import {
+  Activity,
+  BarChart3,
+  FolderTree,
+  Image,
+  LayoutDashboard,
+  Mail,
+  MessageSquare,
+  Package,
+  Settings,
+  Shield,
+  Tag,
+  UserCheck,
+  Users,
+} from 'lucide-react';
+
+export const SUPER_ADMIN_NAV_ITEMS = [
+  { to: '/super-admin/dashboard', label: 'Overview', icon: LayoutDashboard, end: true },
+  { to: '/super-admin/products', label: 'Products', icon: Package },
+  { to: '/super-admin/categories', label: 'Categories', icon: FolderTree },
+  { to: '/super-admin/brands', label: 'Brands', icon: Tag },
+  { to: '/super-admin/admins', label: 'Administrators', icon: UserCheck },
+  { to: '/super-admin/permissions', label: 'Permissions', icon: Shield },
+  { to: '/super-admin/customers', label: 'Customers', icon: Users },
+  { to: '/super-admin/activity-logs', label: 'Activity Logs', icon: Activity },
+  { to: '/super-admin/analytics', label: 'Analytics', icon: BarChart3 },
+  { to: '/super-admin/banners', label: 'Banners', icon: Image },
+  { to: '/super-admin/messages', label: 'Messages', icon: MessageSquare },
+  { to: '/super-admin/newsletter', label: 'Newsletter', icon: Mail },
+  { to: '/super-admin/settings', label: 'Settings', icon: Settings },
+];
